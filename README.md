@@ -1,6 +1,6 @@
 # Interactive Diffusion for Medical Image Segmentation via Scribble-Conditioned Guidance
 
-<img src="img/structure.png" alt="Model structure" align="right" width="400">
+<img src="img/structure.png" alt="Model structure" align="right" width="800">
 
 **Built on the MedSegDiff diffusion backbone, we introduce a ControlNet-style conditional branch driven by user scribbles. An adjustable scribble-weight balances robustness and controllability, and a lightweight Gradio UI is provided for interactive segmentation.**
 
@@ -11,7 +11,7 @@
 <!-- Built on the MedSegDiff diffusion backbone, we introduce a ControlNet-style conditional branch driven by user scribbles. An adjustable scribble-weight balances robustness and controllability, and a lightweight Gradio UI is provided for interactive segmentation. -->
 
 <!-- ![Model structure](img/structure.png)   -->
-![User interface](img/ui.png)
+![User interface](img/UI.png)
 
 ## Key Features
 - **Controllable interaction:** Users provide semantic guidance via scribbles; the scribble-weight is adjustable, exhibiting “low weight = robust; high weight = controllable” behaviour.
